@@ -44,9 +44,9 @@ Chic Circle is a mobile application that brings technology and style together. A
 - **Push Notifications:** **Firebase**.
 
 ## My Contribution
-- Development of the **Android app** in Kotlin.
-- Contribution to the **NestJS backend**.
-- Build and delivery of the **Android APK**.
+- **User management** on the Android app, in Kotlin and Jetpack Compose.
+- **User management** on the NestJS backend.
+- Build of the **Android APK**.
 
 ## Demo
 Watch the app in action on my portfolio: [maramnjahi.me](https://maramnjahi.me/#chic-circle)
