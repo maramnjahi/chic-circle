@@ -1,34 +1,55 @@
-# Chic Circle
+# Chic Circle: Fashion Powered by AI 👗
 
-A fashion app that combines an AI wardrobe with a marketplace, built for Android and iOS.
+Chic Circle is a mobile application that brings technology and style together. Available on **Android** and **iOS**, it lets users shop, sell, organize their wardrobe and get outfit ideas powered by AI.
+
+**Note:** The source code of Chic Circle is private. This `README.md` presents the project, its features and my contribution.
 
 ![Chic Circle](preview.jpg)
 
-> Team project at ESPRIT. The source code is private. This repository presents the project and my contribution.
+## Table of Contents
+- [Key Features](#key-features)
+- [Technologies Used](#technologies-used)
+- [My Contribution](#my-contribution)
+- [Demo](#demo)
 
-## Features
+## Key Features
 
-- **AI-powered closet**: each piece is tagged automatically by type, mood, occasion and weather.
-- **Outfit suggestions**: personalized outfits based on mood, weather and upcoming occasions.
-- **Outfit analysis**: feedback on an outfit from a camera photo.
-- **Marketplace**: buy and sell clothes, with push notifications for sellers.
+### Shop or Sell 🛍️
+- As a **seller**, list clothes and outfits directly in the app.
+- As a **client**, browse a marketplace of trending pieces matched to your style.
 
-## Tech stack
+### AI-Powered Closet 👚
+- Add your clothes to a virtual closet, and **Gemini** automatically recognizes:
+  - Type of clothing
+  - Mood
+  - Occasion
+  - Weather compatibility
 
-| Area | Technologies |
-|---|---|
-| Android | Kotlin, Jetpack Compose |
-| iOS | SwiftUI |
-| Backend | NestJS |
-| AI | Gemini |
-| Services | Firebase |
+### Personalized Outfit Suggestions 🧥
+- Outfits generated from your own closet, based on your mood, the weather and your upcoming occasions.
 
-## My contribution
+### Outfit Analysis with the Camera 📸
+- Take a photo of your outfit and get AI recommendations adapted to the current weather.
 
-- Android app in Kotlin
-- NestJS backend
-- Android release build (APK)
+### Push Notifications 🔔
+- Sellers are notified when a client makes an offer, with the item and the proposed price.
+
+## Technologies Used
+- **Backend:** **NestJS**, secured with **JWT authentication**.
+- **Mobile:**
+  - **Android:** Kotlin with Jetpack Compose.
+  - **iOS:** SwiftUI.
+- **AI Integration:** **Gemini AI** for recognition and recommendations.
+- **Deployment:** Backend hosted on **Azure**.
+- **Push Notifications:** **Firebase**.
+
+## My Contribution
+- Development of the **Android app** in Kotlin.
+- Contribution to the **NestJS backend**.
+- Build and delivery of the **Android APK**.
 
 ## Demo
+Watch the app in action on my portfolio: [maramnjahi.me](https://maramnjahi.me/#chic-circle)
 
-See the project on my portfolio: [maramnjahi.me](https://maramnjahi.me/#chic-circle)
+---
+*Team project, ESPRIT.*
